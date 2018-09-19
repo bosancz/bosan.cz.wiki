@@ -1,6 +1,6 @@
 ## Autentizační JWT tokeny
 
-Autentizace klientské aplikace se serverem je prováděna pomocí [JWT tokenů](https://jwt.io). Tyto tokeny obsahují následující data a jsou podepsané pomocí klíče a HMAC SHA256.
+Autentizace klientské aplikace se serverem je prováděna pomocí [JWT tokenů](https://jwt.io). Tyto tokeny obsahují následující data a jsou podepsané HMAC SHA256 pomocí klíče uloženého v konfiguraci.
 ```javascript
 {
   "_id": "kopec", // id uživatele
