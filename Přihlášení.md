@@ -20,7 +20,7 @@ Každý účet má login (```user._id```) a heslo (```user.password```). Hesla j
 
 ### Přihlášení přes token zaslaný na mail
 
-Odeslání přihlašovacího odkazu na e-mail je vyvoláno POST requestem na endpointu ```/api/login/sendlink```. Odkaz obsahuje token, platný jednu hodinu, který lze přímo použít k autentizaci dalších requestů. Například k nastavení nového hesla.
+Odeslání přihlašovacího odkazu na e-mail je vyvoláno na endpointu ```POST /api/login/sendlink```. Odkaz se odešle na email spojený s účtem a obsahuje token platný jednu hodinu, který lze přímo použít k autentizaci dalších requestů. Například k nastavení nového hesla.
 
 ### Přihlášení přes GSuite
 
