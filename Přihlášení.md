@@ -18,7 +18,7 @@ Při zpracování requestu je vždy ověřen podpis a časová platnost tokenu. 
 
 Každý účet má login (```user._id```) a heslo (```user.password```). Hesla jsou hashovaná pomocí [bcrypt.js](https://github.com/dcodeIO/bcrypt.js). Přihlášení probíhá přes endpoint ```POST /api/login``` a po úspěšném přihlášení je vygenerován JWT token, který je odeslán klientovi. Ten je poté použit pro autentizaci dalších requestů. Token má krátkou životnost a proto je potřeba ho obnovovat.
 
-### Přihlášení přes token zaslaný na mail
+### Zaslání tokenu na e-mail
 
 Odeslání přihlašovacího odkazu na e-mail je vyvoláno na endpointu ```POST /api/login/sendlink```. Odkaz se odešle na email spojený s účtem a obsahuje token platný jednu hodinu, který lze přímo použít k autentizaci dalších requestů. Například k nastavení nového hesla.
 
