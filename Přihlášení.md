@@ -29,3 +29,7 @@ Po kliknutí na tlačítko Přihlásit přes Bošánovský mail je spuštěno p�
 ### Obnovení tokenu
 
 Probíhá přes endpoint ```GET /api/login/renew```. Pokud je dodán platný token, je obratem vydán nový s novou platností.
+
+## Invalidace tokenů
+
+V sou4asnosti není implementován způsob invalidace jednotlivých tokenů. Lze invalidovat všechny tokeny naráz změnou podepisovacího klíče. Vydané tokeny pak neprojdou ověřením podpisu.
