@@ -1,4 +1,4 @@
-# Autentizační JWT tokeny
+## Autentizační JWT tokeny
 
 Autentizace klientské aplikace se serverem je prováděna pomocí [JWT tokenů](https://jwt.io). Tyto tokeny obsahují následující data a jsou podepsané pomocí klíče a HMAC SHA256.
 ```javascript
@@ -12,20 +12,20 @@ Autentizace klientské aplikace se serverem je prováděna pomocí [JWT tokenů]
 
 Při zpracování requestu je vždy ověřen podpis a časová platnost tokenu. Následně je dle rolí vyhodnoceno povolení k danému requestu.
 
-# Způsoby získání tokenu
+## Způsoby získání tokenu
 
-## Přihlášení přes login a heslo
+### Přihlášení přes login a heslo
 
 Každý účet má neměnné ID (```user._id```) a heslo (```user.password```). Hesla jsou hashovaná pomocí [bcrypt.js](https://github.com/dcodeIO/bcrypt.js). Přihlášení probíhá POST requestem na endpoint ```/api/login``` a po úspěšném přihlášení je vygenerován JWT token, který je odeslán klientovi. Ten je poté použit pro autentizaci dalších requestů. Token má krátkou životnost a proto je potřeba ho obnovovat.
 
-## Přihlášení přes token zaslaný na mail
+### Přihlášení přes token zaslaný na mail
 
 Odeslání přihlašovacího odkazu na e-mail je vyvoláno POST requestem na endpointu ```/api/login/sendlink```. Odkaz obsahuje token, platný jednu hodinu, který lze přímo použít k autentizaci dalších requestů. Například k nastavení nového hesla.
 
-## Přihlášení přes GSuite
+### Přihlášení přes GSuite
 
 Po kliknutí na tlačítko Přihlásit přes Bošánovský mail je spuštěno přihlášení přes Google API. Jakmile se uživatel přihlásí do svého účtu, dostaneme Google id_token, který je odeslán na server. Na serveru je podpis tokenu ověřen pomocí veřejných klíčů Google a následně spárován pomocí e-mailu (```user.email```) k bošánovskému účtu. Poté je vydán JWT token, který se používá pro autentizaci dalších requestů.
 
-## Obnovení tokenu
+### Obnovení tokenu
 
 Probíhá POST requestem na endpoint ```/api/login/renew```. Pokud je dodán platný token, je obratem vydán nový s novou platností.
