@@ -16,7 +16,7 @@ Při zpracování requestu je vždy ověřen podpis a časová platnost tokenu. 
 
 ### Přihlášení přes login a heslo
 
-Každý účet má login (```user._id```) a heslo (```user.password```). Hesla jsou hashovaná pomocí [bcrypt.js](https://github.com/dcodeIO/bcrypt.js). Přihlášení probíhá POST requestem na endpoint ```/api/login``` a po úspěšném přihlášení je vygenerován JWT token, který je odeslán klientovi. Ten je poté použit pro autentizaci dalších requestů. Token má krátkou životnost a proto je potřeba ho obnovovat.
+Každý účet má login (```user._id```) a heslo (```user.password```). Hesla jsou hashovaná pomocí [bcrypt.js](https://github.com/dcodeIO/bcrypt.js). Přihlášení probíhá přes endpoint ```POST /api/login``` a po úspěšném přihlášení je vygenerován JWT token, který je odeslán klientovi. Ten je poté použit pro autentizaci dalších requestů. Token má krátkou životnost a proto je potřeba ho obnovovat.
 
 ### Přihlášení přes token zaslaný na mail
 
@@ -28,4 +28,4 @@ Po kliknutí na tlačítko Přihlásit přes Bošánovský mail je spuštěno p�
 
 ### Obnovení tokenu
 
-Probíhá POST requestem na endpoint ```/api/login/renew```. Pokud je dodán platný token, je obratem vydán nový s novou platností.
+Probíhá přes endpoint ```GET /api/login/renew```. Pokud je dodán platný token, je obratem vydán nový s novou platností.
