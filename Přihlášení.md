@@ -14,6 +14,7 @@ Každý request, kromě requestů pro které stačí role `guest`, musí obsahov
 ```http
 Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiJrb3BlYyIsInJvbGVzIjpbImNsZW4iLCJ2ZWRvdWNpIiwicmV2aXpvciIsInNwcmF2Y2UiXSwiaWF0IjoxNTM3MzU2OTEzLCJleHAiOjE1MzczNjA1MTN9.sxgXftCLvsjnfhuucsJCdl-3WAjZUktIYlWR9dLZc6g
 ```
+(tento vzorový token byl podepsán heslem `heslo_pro_wiki`)
 
 Při zpracování requestu je vždy ověřen podpis a časová platnost tokenu. Následně je dle rolí vyhodnoceno povolení k danému requestu.
 
