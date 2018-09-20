@@ -12,7 +12,7 @@ Autentizace klientské aplikace se serverem je prováděna pomocí [JWT tokenů]
 Každý request, kromě requestů pro které stačí role `guest`, musí obsahovat hlavičku s tokenem:
 
 ```http
-Authorization: Bearer eyJhbGciOiJIUz...
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiJrb3BlYyIsInJvbGVzIjpbImNsZW4iLCJ2ZWRvdWNpIiwicmV2aXpvciIsInNwcmF2Y2UiXSwiaWF0IjoxNTM3MzU2OTEzLCJleHAiOjE1MzczNjA1MTN9.sxgXftCLvsjnfhuucsJCdl-3WAjZUktIYlWR9dLZc6g
 ```
 
 Při zpracování requestu je vždy ověřen podpis a časová platnost tokenu. Následně je dle rolí vyhodnoceno povolení k danému requestu.
