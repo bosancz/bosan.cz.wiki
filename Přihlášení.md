@@ -9,6 +9,11 @@ Autentizace klientské aplikace se serverem je prováděna pomocí [JWT tokenů]
   "exp": 1537360513 // datum a čas platnosti
 }
 ```
+Každý request, kromě requestů pro které stačí role `guest`, musí obsahovat hlavičku s tokenem:
+
+```http
+Authorization: Bearer eyJhbGciOiJIUz...
+```
 
 Při zpracování requestu je vždy ověřen podpis a časová platnost tokenu. Následně je dle rolí vyhodnoceno povolení k danému requestu.
 
