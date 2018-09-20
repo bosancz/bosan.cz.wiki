@@ -37,4 +37,4 @@ Probíhá přes endpoint ```GET /api/login/renew```. Pokud je dodán platný tok
 
 ## Invalidace tokenů
 
-V současnosti není implementován způsob invalidace jednotlivých tokenů. Lze invalidovat všechny tokeny naráz změnou podepisovacího klíče. Vydané tokeny pak neprojdou ověřením podpisu.
+V současnosti není implementován způsob invalidace jednotlivých tokenů. V případě incidentu lze invalidovat všechny tokeny naráz změnou podepisovacího klíče. Vydané tokeny pak neprojdou ověřením podpisu.
