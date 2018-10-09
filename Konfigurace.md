@@ -1,0 +1,3 @@
+# Variabilní konfigurace
+
+# Kompilovaná konfigurace
