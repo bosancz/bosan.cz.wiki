@@ -1,6 +1,6 @@
 # Variabilní konfigurace
 
-TODO: Popsat endpoint ```/api/config``` a schéma JSONu
+TODO: Popsat schéma JSONu a nastavení endpointu
 
 # Kompilovaná konfigurace
 
