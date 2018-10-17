@@ -27,7 +27,7 @@ Po kliknutí na odkaz s direktivou bude nejdřív zjištěno, zda prohlížeč p
 
 ## Odkaz do interní sekce
 
-Odkaz funguje jen při stisknutém tlačítku SHIFT a přihlášeném uživateli s odpovídajícím oprávněním.
+Použijeme direktivu [AdminLinkDirective](https://github.com/bosancz/bosan.cz/blob/master/src/app/directives/admin-link.directive.ts). Odkaz funguje jen při stisknutém tlačítku SHIFT a přihlášeném uživateli s odpovídajícím oprávněním.
 
 ```html
 <a [adminLink]="'/interni/akce/' + event._id">{{event.name}}</a>
