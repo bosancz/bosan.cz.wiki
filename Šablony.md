@@ -25,7 +25,7 @@ Po kliknutí na odkaz s direktivou bude nejdřív zjištěno, zda prohlížeč p
 <a shareUrl [shareData]="{title:'Název sdíleného',text:'Popis sdíleného'}">Sdílet</a>
 ```
 
-## Odkaz do administrace
+## Odkaz do interní sekce
 
 Odkaz funguje jen při stisknutém tlačítku SHIFT a přihlášeném uživateli s odpovídajícím oprávněním.
 
