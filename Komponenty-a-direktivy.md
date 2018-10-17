@@ -28,3 +28,4 @@ Je možno použít [DateRangePipe](https://github.com/bosancz/bosan.cz/blob/mast
 ### Příklady:
 ```html
 {{[event.dateFrom,event.dateTill] | dateRange:"d. M. y":"d. M.":"d.":" - "}}
+```
