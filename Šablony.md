@@ -1,13 +1,11 @@
 Šablony jsou psané v HTML se [syntaktickými prvky frameworku Angular](https://angular.io/guide/template-syntax). Kromě standardních prvků lze použít další prvky specifické pro tento web:
 
-Directives:
+**Odkazy:**
  - Odkaz pro sdílení na sociálních sítích
  - Odkaz do interní sekce
 
-Pipes:
+**Formát dat:**
  - Zobrazení rozsahu dat
-
-# Directives
 
 ## Odkaz pro sdílení na sociálních sítích
 
@@ -33,8 +31,6 @@ Odkaz funguje jen při stisknutém tlačítku SHIFT a přihlášeném uživateli
 ```html
 <a [adminLink]="'/interni/akce/' + event._id">{{event.name}}</a>
 ```
-
-# Pipes
 
 ## Zobrazení rozsahu dat
 Je možno použít [DateRangePipe](https://github.com/bosancz/bosan.cz/blob/master/src/app/pipes/date-range.pipe.ts). 
