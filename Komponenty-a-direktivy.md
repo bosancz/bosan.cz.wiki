@@ -1,10 +1,14 @@
+ - [Odkaz pro sdílení na sociálních sítích](https://github.com/bosancz/bosan.cz/wiki/Komponenty-a-direktivy#odkaz-pro-sd%C3%ADlen%C3%AD-na-soci%C3%A1ln%C3%ADch-s%C3%ADt%C3%ADch)
+ - [Automatické zobrazení rozsahu dat](https://github.com/bosancz/bosan.cz/wiki/Komponenty-a-direktivy/_edit#automatick%C3%A9-zobrazen%C3%AD-rozsahu-dat)
+
+# Odkazy
+
 ## Odkaz pro sdílení na sociálních sítích
 
 Pro sdílení na sociálních sítích lze použít direktivu [ShareUrlDirective](https://github.com/bosancz/bosan.cz/blob/master/src/app/directives/share-url.directive.ts). Tuto direktivu připojíme k odkazu použitím parametru ```shareUrl```, viz příklady níže.
 
 Po kliknutí na odkaz s direktivou bude nejdřív zjištěno, zda prohlížeč podporuje metodu [navigator.share](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/share). Pokud ano, bude url předána této metodě. Pokud ne, bude otevřen dialog s komponentou [SharingModalComponent](https://github.com/bosancz/bosan.cz/tree/master/src/app/components/sharing-modal).
 
-### Příklady použití:
 ```html
 <!-- Jednoduché sdílení aktuální URL --->
 <a shareUrl>Sdílet</a>
@@ -16,6 +20,16 @@ Po kliknutí na odkaz s direktivou bude nejdřív zjištěno, zda prohlížeč p
 <a shareUrl [shareData]="{title:'Název sdíleného',text:'Popis sdíleného'}">Sdílet</a>
 ```
 
+## Odkaz do administrace
+
+Odkaz funguje jen při stisknutém tlačítku SHIFT a přihlášeném uživateli s odpovídajícím oprávněním.
+
+```html
+<a [adminLink]="'/interni/akce' + event._id">{{event.name}}</a>
+```
+
+# Datumy
+
 ## Automatické zobrazení rozsahu dat
 Je možno použít [DateRangePipe](https://github.com/bosancz/bosan.cz/blob/master/src/app/pipes/date-range.pipe.ts). 
  - Vstupním parametrem musí být pole dvou dat ve formátu přijatelném pro konstruktor objektu [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
@@ -25,7 +39,6 @@ Je možno použít [DateRangePipe](https://github.com/bosancz/bosan.cz/blob/mast
    3. Formát prvního data v případě odlišných dnů (výchozí "d.")
    4. Oddělovač dat (výchozí " ~ ")
 
-### Příklady:
 ```html
 {{[event.dateFrom,event.dateTill] | dateRange}}
 
