@@ -20,12 +20,14 @@ Po kliknutí na odkaz s direktivou bude nejdřív zjištěno, zda prohlížeč p
 Je možno použít [DateRangePipe](https://github.com/bosancz/bosan.cz/blob/master/src/app/pipes/date-range.pipe.ts). 
  - Vstupním parametrem musí být pole dvou dat ve formátu přijatelném pro konstruktor objektu [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
  - Dalšími parametry jsou:
-   1. Formát prvního data v případě odlišných let a formát druhého data
-   2. Formát prvního data v případě odlišných měsíců
-   3. Formát prvního data v případě odlišných dnů
-   4. Oddělovač dat
+   1. Formát prvního data v případě odlišných let a formát druhého data (výchozí "d. M. y")
+   2. Formát prvního data v případě odlišných měsíců (výchozí "d. M.")
+   3. Formát prvního data v případě odlišných dnů (výchozí "d.")
+   4. Oddělovač dat (výchozí " ~ ")
 
 ### Příklady:
 ```html
+{{[event.dateFrom,event.dateTill] | dateRange}}
+
 {{[event.dateFrom,event.dateTill] | dateRange:"d. M. y":"d. M.":"d.":" - "}}
 ```
