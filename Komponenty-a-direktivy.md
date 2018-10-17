@@ -1,6 +1,3 @@
- - [Odkaz pro sdílení na sociálních sítích](https://github.com/bosancz/bosan.cz/wiki/Komponenty-a-direktivy#odkaz-pro-sd%C3%ADlen%C3%AD-na-soci%C3%A1ln%C3%ADch-s%C3%ADt%C3%ADch)
- - [Automatické zobrazení rozsahu dat](https://github.com/bosancz/bosan.cz/wiki/Komponenty-a-direktivy/_edit#automatick%C3%A9-zobrazen%C3%AD-rozsahu-dat)
-
 # Odkazy
 
 ## Odkaz pro sdílení na sociálních sítích
