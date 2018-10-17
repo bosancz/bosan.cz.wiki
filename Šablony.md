@@ -1,4 +1,13 @@
-# Odkazy
+Šablony jsou psané v HTML se [syntaktickými prvky frameworku Angular](https://angular.io/guide/template-syntax). Kromě standardních prvků lze použít další prvky specifické pro tento web:
+
+Directives:
+ - Odkaz pro sdílení na sociálních sítích
+ - Odkaz do interní sekce
+
+Pipes:
+ - Zobrazení rozsahu dat
+
+# Directives
 
 ## Odkaz pro sdílení na sociálních sítích
 
@@ -25,9 +34,9 @@ Odkaz funguje jen při stisknutém tlačítku SHIFT a přihlášeném uživateli
 <a [adminLink]="'/interni/akce/' + event._id">{{event.name}}</a>
 ```
 
-# Datumy
+# Pipes
 
-## Automatické zobrazení rozsahu dat
+## Zobrazení rozsahu dat
 Je možno použít [DateRangePipe](https://github.com/bosancz/bosan.cz/blob/master/src/app/pipes/date-range.pipe.ts). 
  - Vstupním parametrem musí být pole dvou dat ve formátu přijatelném pro konstruktor objektu [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
  - Dalšími parametry jsou:
