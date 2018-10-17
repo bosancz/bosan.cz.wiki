@@ -47,10 +47,12 @@ Je možno použít [DateRangePipe](https://github.com/bosancz/bosan.cz/blob/mast
    1. Formát prvního data v případě odlišných let a formát druhého data (výchozí "d. M. y")
    2. Formát prvního data v případě odlišných měsíců (výchozí "d. M.")
    3. Formát prvního data v případě odlišných dnů (výchozí "d.")
-   4. Oddělovač dat (výchozí " ~ ")
+   4. Oddělovač rozsahu dat (výchozí " ~ "), použije se, nejsou data stejná
 
 ```html
+<!-- výchozí hodnoty -->
 {{[event.dateFrom,event.dateTill] | dateRange}}
 
+<!-- manuální specifikace formátu -->
 {{[event.dateFrom,event.dateTill] | dateRange:"d. M. y":"d. M.":"d.":" - "}}
 ```
