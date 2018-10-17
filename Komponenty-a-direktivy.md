@@ -15,3 +15,16 @@ Po kliknutí na odkaz s direktivou bude nejdřív zjištěno, zda prohlížeč p
 <!-- Ruční nastavení názvu a popisu pro navigator.share --->
 <a shareUrl [shareData]="{title:'Název sdíleného',text:'Popis sdíleného'}">Sdílet</a>
 ```
+
+## Automatické zobrazení rozsahu dat
+Je možno použít [DateRangePipe](https://github.com/bosancz/bosan.cz/blob/master/src/app/pipes/date-range.pipe.ts). 
+ - Vstupním parametrem musí být pole dvou dat jako string nebo objekt Date
+ - Dalšími parametry jsou:
+   1. Formát prvního data v případě odlišných let a formát druhého data
+   2. Formát prvního data v případě odlišných měsíců
+   3. Formát prvního data v případě odlišných dnů
+   4. Oddělovač dat
+
+### Příklady:
+```html
+{{[event.dateFrom,event.dateTill] | dateRange:"d. M. y":"d. M.":"d.":" - "}}
