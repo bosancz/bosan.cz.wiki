@@ -1,0 +1,17 @@
+## Odkaz pro sdílení na sociálních sítích
+
+Pro sdílení na sociálních sítích lze použít direktivu [ShareUrlDirective](https://github.com/bosancz/bosan.cz/blob/master/src/app/directives/share-url.directive.ts). Tuto direktivu připojíme k odkazu použitím parametru ```shareUrl```, viz příklady níže.
+
+Po kliknutí na odkaz s direktivou bude nejdřív zjištěno, zda prohlížeč podporuje metodu [navigator.share](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/share). Pokud ano, bude url předána této metodě. Pokud ne, bude otevřen dialog s komponentou [SharingModalComponent](https://github.com/bosancz/bosan.cz/tree/master/src/app/components/sharing-modal).
+
+### Příklady použití:
+```html
+<!-- Jednoduché sdílení aktuální URL --->
+<a shareUrl>Sdílet</a>
+
+<!-- Jednoduché sdílení vybrané URL --->
+<a shareUrl="http://example.com">Sdílet</a>
+
+<!-- Ruční nastavení názvu a popisu pro navigator.share --->
+<a shareUrl [shareData]="{title:'Název sdíleného',text:'Popis sdíleného'}">Sdílet</a>
+```
