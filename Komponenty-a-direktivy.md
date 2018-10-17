@@ -22,7 +22,7 @@ Po kliknutí na odkaz s direktivou bude nejdřív zjištěno, zda prohlížeč p
 Odkaz funguje jen při stisknutém tlačítku SHIFT a přihlášeném uživateli s odpovídajícím oprávněním.
 
 ```html
-<a [adminLink]="'/interni/akce' + event._id">{{event.name}}</a>
+<a [adminLink]="'/interni/akce/' + event._id">{{event.name}}</a>
 ```
 
 # Datumy
