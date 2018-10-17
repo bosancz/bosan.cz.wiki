@@ -18,7 +18,7 @@ Po kliknutí na odkaz s direktivou bude nejdřív zjištěno, zda prohlížeč p
 
 ## Automatické zobrazení rozsahu dat
 Je možno použít [DateRangePipe](https://github.com/bosancz/bosan.cz/blob/master/src/app/pipes/date-range.pipe.ts). 
- - Vstupním parametrem musí být pole dvou dat jako string nebo objekt Date
+ - Vstupním parametrem musí být pole dvou dat ve formátu přijatelném pro konstruktor objektu [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
  - Dalšími parametry jsou:
    1. Formát prvního data v případě odlišných let a formát druhého data
    2. Formát prvního data v případě odlišných měsíců
