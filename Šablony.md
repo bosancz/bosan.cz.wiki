@@ -5,6 +5,7 @@
  - Odkaz do interní sekce
 
 **Formát dat:**
+ - Doplnění názvu a barvy oddílu
  - Zobrazení rozsahu dat
 
 ## Odkaz pro sdílení na sociálních sítích
@@ -30,6 +31,13 @@ Odkaz funguje jen při stisknutém tlačítku SHIFT a přihlášeném uživateli
 
 ```html
 <a [adminLink]="'/interni/akce/' + event._id">{{event.name}}</a>
+```
+## Doplnění názvu a barvy oddílu
+
+Pokud mám kód oddílu (např. ```member.group```), dostanu barvu a název jednodušše pomoci [GroupPipe](https://github.com/bosancz/bosan.cz/blob/master/src/app/pipes/group.pipe.ts):
+
+```html
+<span [style.background-color]="member.group | group:'color'">{{member.group | group:'name'}}</span>
 ```
 
 ## Zobrazení rozsahu dat
