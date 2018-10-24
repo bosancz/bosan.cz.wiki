@@ -1,1 +1,1 @@
-Používáme [Bootstrap 4](http://getbootstrap.com/) s modulem do Angularu [NGX Bootstrap](https://valor-software.com/ngx-bootstrap/).
+Používáme [Bootstrap 4](http://getbootstrap.com/) s modulem do Angularu [ngx-bootstrap](https://valor-software.com/ngx-bootstrap/).
