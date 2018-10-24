@@ -3,3 +3,4 @@
 * [Šablony](https://github.com/bosancz/bosan.cz/wiki/Šablony)
   * Direktivy
   * Komponenty
+* [Konfigurace](https://github.com/bosancz/bosan.cz/wiki/Konfigurace)
