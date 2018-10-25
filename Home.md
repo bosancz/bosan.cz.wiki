@@ -1,4 +1,3 @@
-* [Úvod](https://github.com/bosancz/bosan.cz/wiki)
 * [Přihlášení](https://github.com/bosancz/bosan.cz/wiki/Přihlášení)
 * Aplikace
   * [Notifikace](https://github.com/bosancz/bosan.cz/wiki/Notifikace)
