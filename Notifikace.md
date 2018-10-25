@@ -11,7 +11,7 @@ export class MyExampleComponent {
   constructor(private toastService:ToastService) { }
 
   displayToast(){
-    this.toastService.toast("My example message.")
+    this.toastService.toast("My example message.");
   }
 
 }
