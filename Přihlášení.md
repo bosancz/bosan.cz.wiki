@@ -9,8 +9,16 @@ Autentizace klientské aplikace se serverem je prováděna pomocí [JWT tokenů]
   "exp": 1537360513 // datum a čas platnosti
 }
 ```
-Každý request, kromě requestů pro které stačí role `guest`, musí obsahovat hlavičku s tokenem (tento vzorový token byl podepsán klíčem "heslo_pro_wiki"):
+Každý request, kromě requestů pro které stačí role `guest`, musí obsahovat hlavičku s tokenem.
 
+#### Vzorový token
+Tento vzorový token si můžete ověřit na [jwt.io](https://jwt.io), byl podepsán klíčem "heslo_pro_wiki".
+
+```
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiJrb3BlYyIsInJvbGVzIjpbImNsZW4iLCJ2ZWRvdWNpIiwicmV2aXpvciIsInNwcmF2Y2UiXSwiaWF0IjoxNTM3MzU2OTEzLCJleHAiOjE1MzczNjA1MTN9.sxgXftCLvsjnfhuucsJCdl-3WAjZUktIYlWR9dLZc6g
+```
+
+#### Vzorová hlavička
 ```http
 Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiJrb3BlYyIsInJvbGVzIjpbImNsZW4iLCJ2ZWRvdWNpIiwicmV2aXpvciIsInNwcmF2Y2UiXSwiaWF0IjoxNTM3MzU2OTEzLCJleHAiOjE1MzczNjA1MTN9.sxgXftCLvsjnfhuucsJCdl-3WAjZUktIYlWR9dLZc6g
 ```
