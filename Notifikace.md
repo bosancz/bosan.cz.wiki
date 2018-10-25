@@ -4,7 +4,7 @@ Notifikace jsou řešeny pomocí service ToastService:
 import { ToastService } from "app/services/toast.service";
 
 @Component({
-...
+  ...
 })
 export class MyExampleComponent {
   
@@ -13,4 +13,5 @@ export class MyExampleComponent {
   displayToast(){
     this.toastService.toast("My example message.")
   }
+
 }
