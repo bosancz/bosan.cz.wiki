@@ -1,3 +1,6 @@
+EDIT: Nyní se dělá pomocí LayoutService. 
+TODO: Upravit
+
 Nastavení průhlednosti menu (např. na stránkách O nás a Tábor) se provádí pomocí service MenuService:
 
 ```typescript
