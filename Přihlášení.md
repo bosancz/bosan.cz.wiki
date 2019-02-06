@@ -1,5 +1,7 @@
 ## Autentizační JWT tokeny
 
+TODO: Aktualizovat, přidat cookies
+
 Autentizace klientské aplikace se serverem je prováděna pomocí [JWT tokenů](https://jwt.io). Tyto tokeny obsahují následující data a jsou podepsané HMAC SHA256 pomocí klíče uloženého v konfiguraci.
 ```javascript
 {
