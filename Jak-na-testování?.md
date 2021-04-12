@@ -21,17 +21,13 @@ Kód k webovým stránkám jakožto i chyby, úpravy atd. máme na GitHubu. Tam 
 
     Tým `Testování` v pull requestu přidáme do `Request review`, čímž vám dáme vědět, že je tu něco nového k otestování. Informaci o tom, že jste byli přidáni, dostanete jako notifikaci. Jestli si nastavíte, aby vám notifikace chodily na mail, nebo ne už je na vás.
 
-3) **Dohodnete se, kdo funkci otestuje**
-
-    Zpravidla nám stačí, aby funkci otestoval jen jeden člověk. Když bychom chtěli víc lidí, napíšeme to do PR. Proto se dohodněte, kdo to bude, a napište to do komentáře. Jak se dohodnete je na vás. Může to být i tak, že kdo první napíše, že to bere, ten testuje. Jen prosím nenechte PR viset, aniž by o testerovi bylo rozhodnuto.
-
-4) **Otestujte web**
+3) **Otestujte web**
 
     Dle zadání vyzkoušejte, co se dá. Zkoušejte klikat na tlačítka, zadávat třeba i nesmyslné hodnoty. Vytvořit akci beze jména apod.
 
     Když se budete chtít na něco doptat napište k pull requestu komentář.
 
-5) **Dejte vědět, jak to dopadlo**
+4) **Dejte vědět, jak to dopadlo**
 
     Na pull requestu dáte vědět jak to dopadlo.
 
@@ -41,6 +37,6 @@ Kód k webovým stránkám jakožto i chyby, úpravy atd. máme na GitHubu. Tam 
 
     ![](https://docs.github.com/assets/images/help/pull_requests/pull-request-review-statuses.png)
 
-6) **Změna bude nasazena na web**
+5) **Změna bude nasazena na web**
 
     Jakmile bude vše otestováno a opraveno a kliknuli jste na `Approve`, pull request schválíme (v některých případech to bude automaticky), nová funkce bude sloučena do hlavního kódu webu - říká se tomu `Merge`. Následně bude chvíli trvat, než se všechno zprocesuje, ale cca do deseti minut, by to mělo být veřejné.
