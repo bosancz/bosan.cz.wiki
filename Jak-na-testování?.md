@@ -23,7 +23,7 @@ Kód k webovým stránkám jakožto i chyby, úpravy atd. máme na GitHubu. Tam 
 
 3) **Dohodnete se, kdo funkci otestuje**
 
-    Zpravidla nám stačí, aby funkci otestoval jen jeden člověk. Když bychom chtěli víc lidí, napíšeme to do PR. Proto si řekněte, kdo funkci otestuje. K PR pak napište komentář, kdo funkci testuje.
+    Zpravidla nám stačí, aby funkci otestoval jen jeden člověk. Když bychom chtěli víc lidí, napíšeme to do PR. Proto si řekněte, kdo to bude a napište to do komentáře.
 
 4) **Otestujte web**
 
