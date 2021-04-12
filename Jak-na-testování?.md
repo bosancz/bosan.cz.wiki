@@ -25,18 +25,18 @@ Kód k webovým stránkám jakožto i chyby, úpravy atd. máme na GitHubu. Tam 
 
     Dle zadání vyzkoušejte, co se dá. Zkoušejte klikat na tlačítka, zadávat třeba i nesmyslné hodnoty. Vytvořit akci beze jména apod.
 
-    Když se budete chtít na něco doptat napište k pull requestu komentář.
-
 4) **Dejte vědět, jak to dopadlo**
 
     Na pull requestu dáte vědět jak to dopadlo.
 
-    Když jsme našli nějaké chyby, kliknete na možnost `Request changes`. Do komentáře napíšete, co vám přesně nefungovalo, jestli jste byli na mobilu nebo počítači a další detaily. Někdo z nás to opraví a požádá vás znovu o otestování.
+    Pokud vám něco nebude jasné, vyberete možnost `Comment` a přidáte komentář.
 
-    Když bude vše fungovat, kliknete na `Approve`
+    Pokud jste našli nějaké chyby, vyberete možnost `Request changes`. Do komentáře napíšete, co vám přesně nefungovalo, jestli jste byli na mobilu nebo počítači a další detaily. Někdo z nás to opraví a později vás požádá znovu o otestování.
+
+    Když bude vše fungovat, vyberete možnost `Approve`
 
     ![](https://docs.github.com/assets/images/help/pull_requests/pull-request-review-statuses.png)
 
 5) **Změna bude nasazena na web**
 
-    Jakmile bude vše otestováno a opraveno a kliknuli jste na `Approve`, pull request schválíme (v některých případech to bude automaticky), nová funkce bude sloučena do hlavního kódu webu - říká se tomu `Merge`. Následně bude chvíli trvat, než se všechno zprocesuje, ale cca do deseti minut, by to mělo být veřejné.
+    Jakmile bude vše otestováno a opraveno a kliknuli jste na `Approve`, pull request schválíme (v některých případech to bude automaticky), nová funkce pak bude sloučena do hlavního kódu webu - říká se tomu `Merge`. Následně bude chvíli trvat, než se všechno zprocesuje, ale cca do deseti minut by to mělo být veřejné.
