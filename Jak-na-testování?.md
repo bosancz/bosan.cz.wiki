@@ -8,7 +8,7 @@ Ne! Stačí se jen naučit s relativně jednoduchým rozhraním GitHubu (postup 
 
 2) Napiš na propagace@bosan.cz svůj GitHub login a pošleme ti pozvánku do githubuvé organizace `bosancz` a do týmu testerů.
 
-3) Zkontroluj si mail a přijmi zaslanou pozvánku.
+3) Kontroluj si mail a přijmi zaslanou pozvánku.
 
 ## Jak probíhá testování nové funkce
 
