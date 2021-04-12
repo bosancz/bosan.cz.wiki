@@ -1,6 +1,6 @@
 ## Musím umět programovat?
 
-Ne! Nemusíš umět vlastně skoro nic. Stačí se jen naučit s relativně jednoduchým rozhraním GitHubu (postup je popsán níže) a pak už jen proklikávat web.
+Ne! Stačí se jen naučit s relativně jednoduchým rozhraním GitHubu (postup je popsán níže) a pak už jen proklikávat web.
 
 ## Co si musím zařídit před testováním
 
