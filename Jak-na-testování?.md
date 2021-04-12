@@ -18,7 +18,7 @@ Ne! Stačí se jen naučit s relativně jednoduchým rozhraním GitHubu (postup 
 
 2) **Požádáme tým testerů o otestování**
 
-    Tým `Testování` v pull requestu přidáme do `Request review`, čímž vám dáme vědět, že je tu něco nového k otestování. Informaci o tom, že jste byli přidáni, dostanete jako notifikaci. Jestli si nastavíte, aby vám notifikace chodily na mail, nebo ne už je na vás.
+    Tým `Testování` v pull requestu přidáme do `Reviewers`, čímž vám dáme vědět, že je tu něco nového k otestování. Informaci o tom, že jste byli přidáni, dostanete jako notifikaci. Jestli si nastavíte, aby vám notifikace chodily na mail, nebo ne už je na vás.
 
 3) **Otestujte web**
 
