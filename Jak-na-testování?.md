@@ -4,8 +4,7 @@ Ne! Stačí se jen naučit s relativně jednoduchým rozhraním GitHubu (postup 
 
 ## Co si musím zařídit před testováním
 
-1) [Zaregistruj se na github.com](https://github.com/join). 
-Kód k webovým stránkám jakožto i chyby, úpravy atd. máme na GitHubu. Tam spravujeme i testování. Účet si tam zařídíš jednoduše na 
+1) [Zaregistruj se na github.com](https://github.com/join). Tam spravujeme i testování, kód k webovým stránkám i hlášení chyb. 
 
 2) Napiš na propagace@bosan.cz svůj GitHub login a pošleme ti pozvánku do githubuvé organizace `bosancz` a do týmu testerů.
 
