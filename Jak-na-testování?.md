@@ -15,11 +15,11 @@ Kód k webovým stránkám jakožto i chyby, úpravy atd. máme na GitHubu. Tam 
 
 1) **Naprogramujeme novou funkci a uděláme `Pull request`**
 
-    Vždy když naprogramujeme nějakou novou funkci, uděláme `Pull request (PR)`. To je žádost, aby se naše změna dala do hlavního kódu webu (všechny pull requesty si můžete zobrazit na [zde](https://github.com/bosancz/bosan.cz/pulls)). Do tohoto PR přidáme, co jsme změnili, a hlavně popíšeme, co a jak je potřeba otestovat, tj. jaký je `testovací scénář`.
+    Vždy když naprogramujeme nějakou novou funkci, uděláme `Pull request (PR)`. To je žádost, aby se naše změna dala do hlavního kódu webu (všechny pull requesty si můžete zobrazit na [zde](https://github.com/bosancz/bosan.cz/pulls)). Do tohoto PR napíšeme, co jsme změnili, a hlavně popíšeme, co a jak je potřeba otestovat, tj. jaký je `testovací scénář`.
 
-2) **Požádáme o otestování**
+2) **Požádáme tým testerů o otestování**
 
-    Tým testování v pull requestu přidáme do `Request review`, čímž vám dáme vědět, že je tu něco nového k otestování. Informaci o tom, že jste byli přidáni, dostanete jako notifikaci. Jestli si nastavíte, aby vám notifikace chodily na mail, nebo ne už je na vás.
+    Tým `Testování` v pull requestu přidáme do `Request review`, čímž vám dáme vědět, že je tu něco nového k otestování. Informaci o tom, že jste byli přidáni, dostanete jako notifikaci. Jestli si nastavíte, aby vám notifikace chodily na mail, nebo ne už je na vás.
 
 3) **Dohodnete se, kdo funkci otestuje**
 
