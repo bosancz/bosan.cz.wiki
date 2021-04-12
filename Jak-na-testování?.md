@@ -22,7 +22,7 @@ Ne! Stačí se jen naučit s relativně jednoduchým rozhraním GitHubu (postup 
 
 3) **Otestujte web**
 
-    Dle zadání vyzkoušejte, co se dá. Zkoušejte klikat na tlačítka, zadávat třeba i nesmyslné hodnoty. Vytvořit akci beze jména apod.
+    Dle testovacího scénáře vyzkoušejte, co se dá. Zkoušejte klikat na tlačítka, zadávat třeba i nesmyslné hodnoty. Vytvořit akci beze jména apod. Nebojte se, že něco rozbijete, k tomu testování je.
 
 4) **Dejte vědět, jak to dopadlo**
 
