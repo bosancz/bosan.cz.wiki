@@ -6,7 +6,7 @@ Ne! Stačí se jen naučit s relativně jednoduchým rozhraním GitHubu (postup 
 
 1) [Zaregistruj se na github.com](https://github.com/join). Tam spravujeme testování, kód k webovým stránkám i hlášení chyb. 
 
-2) Napiš na propagace@bosan.cz svůj GitHub login a pošleme ti pozvánku do githubuvé organizace `bosancz` a do týmu testerů.
+2) Napiš na propagace@bosan.cz svůj GitHub login a pošleme ti pozvánku do githubové organizace `bosancz` a do týmu testerů.
 
 3) Kontroluj si mail a přijmi zaslanou pozvánku.
 
