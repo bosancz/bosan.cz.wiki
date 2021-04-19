@@ -1,5 +1,3 @@
-## Jak udělat tvou první úpravu webu?
-
 Pomocí následujícího návodu si nainstaluješ potřebné nástroje a vyzkoušíš udělat první úpravu webu. Možná ti to bude za začátku připadat složité, ale spoustu kroků budeš dělat jen jednou a ty zbylé si brzy zapamatuješ a zautomatizuješ. Udělat správně záplatu na loď ti taky určitě nejdřív přišlo složité a teď už to zvládneš i poslepu.
 
 Návod má čtyři kapitoly:
