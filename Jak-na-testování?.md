@@ -26,7 +26,7 @@ Ne! Stačí se jen naučit s relativně jednoduchým rozhraním GitHubu (postup 
 
 4) **Dejte vědět, jak to dopadlo**
 
-    Výsledek vašeho testování oznámíte opět v pull requestu pomocí následujícíh tří možností:
+    Výsledek vašeho testování oznámíte opět v pull requestu pomocí následujících tří možností:
 
     - **Pokud vám něco nebude jasné**, vyberete možnost `Comment` a přidáte komentář.
     - **Pokud jste našli nějaké chyby**, vyberete možnost `Request changes`. Do komentáře napíšete, co vám přesně nefungovalo, jestli jste byli na mobilu nebo počítači a další detaily. Někdo z nás to opraví a později vás požádá znovu o otestování.
