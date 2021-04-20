@@ -1,3 +1,9 @@
+- [Musím umět programovat?](#mus%C3%ADm-um%C4%9Bt-programovat)
+- [Co si musím zařídit před testováním](https://github.com/bosancz/bosan.cz/wiki/Jak-na-testov%C3%A1n%C3%AD%3F#co-si-mus%C3%ADm-za%C5%99%C3%ADdit-p%C5%99ed-testov%C3%A1n%C3%ADm)
+- [Jak probíhá testování nové funkce](https://github.com/bosancz/bosan.cz/wiki/Jak-na-testov%C3%A1n%C3%AD%3F#jak-prob%C3%ADh%C3%A1-testov%C3%A1n%C3%AD-nov%C3%A9-funkce)
+- [Co když objevím jinou chybu?](#co-kdy%C5%BE-objev%C3%ADm-jinou-chybu)
+
+
 ## Musím umět programovat?
 
 Ne! Stačí se jen naučit s relativně jednoduchým rozhraním GitHubu (postup je popsán níže) a pak už jen proklikávat web.
@@ -37,3 +43,11 @@ Ne! Stačí se jen naučit s relativně jednoduchým rozhraním GitHubu (postup 
 5) **Změna bude nasazena na web**
 
     Jakmile bude vše otestováno a opraveno a kliknuli jste na `Approve`, pull request schválíme (v některých případech to bude automaticky), nová funkce pak bude sloučena do hlavního kódu webu - říká se tomu `Merge`. Následně bude chvíli trvat, než se všechno zprocesuje, ale cca do deseti minut by to mělo být veřejné.
+
+## Co když objevím jinou chybu?
+
+Buď během testování nějaké změny, nebo i během normálního používání webu se může stát, že objevíš chybu, kterou zrovna netestujeme. V tom případě je ideální založit tzv. `Issue`. Tedy hlášení, že je něco špatně. Dělá se to [nahoře v záložce Issues](https://github.com/bosancz/bosan.cz/issues), kde zvolíš [New issue](https://github.com/bosancz/bosan.cz/issues/new). Do tohoto hlášení napíšeš, co se stalo, co jsi místo toho očekával/a a další důležité detaily.
+
+## Není to chyba, ale mám nápad, jak to udělat lépe.
+
+Tohle uděláš úplně stejně. Založíš novou Issue a napíšeš, co by mohlo být lépe.
