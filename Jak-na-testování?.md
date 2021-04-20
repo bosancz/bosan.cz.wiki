@@ -46,7 +46,7 @@ Ne! Stačí se jen naučit s relativně jednoduchým rozhraním GitHubu (postup 
 
 ## Co když objevím jinou chybu?
 
-Buď během testování nějaké změny, nebo i během normálního používání webu se může stát, že objevíš chybu, která ale zrovna nesouvisí s tím, co testujeme. V tom případě je ideální založit tzv. `Issue`. Tedy hlášení, že je něco špatně. Dělá se to [nahoře v záložce Issues](https://github.com/bosancz/bosan.cz/issues), kde zvolíš [New issue](https://github.com/bosancz/bosan.cz/issues/new). Do tohoto hlášení napíšeš, co se stalo, co jsi místo toho očekával/a a další důležité detaily.
+Buď během testování nějaké změny, nebo i během normálního používání webu se může stát, že objevíš chybu, která ale zrovna nesouvisí s tím, co testujeme. V tom případě je ideální založit tzv. `Issue`. Tedy hlášení, že je něco špatně. Dělá se to [nahoře v záložce Issues](https://github.com/bosancz/bosan.cz/issues), kde zvolíš [New issue](https://github.com/bosancz/bosan.cz/issues/new/choose). Do tohoto hlášení napíšeš, co se stalo, co jsi místo toho očekával/a a další důležité detaily.
 
 ## Mám nápad, jak udělat něco lépe!
 
